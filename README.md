@@ -10,13 +10,13 @@
 coverage](https://codecov.io/gh/eliocamp/metR/graph/badge.svg)](https://app.codecov.io/gh/eliocamp/metR)
 [![CRAN
 status](https://www.r-pkg.org/badges/version/metR)](https://CRAN.R-project.org/package=metR)
-[![DOI](https://zenodo.org/badge/96357263.svg)](https://zenodo.org/badge/latestdoi/96357263)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.2593516.svg)](https://doi.org/10.5281/zenodo.2593516)
 
 <!-- badges: end -->
 
 metR packages several functions and utilities that make R better for
 handling meteorological data in the tidy data paradigm. It started
-mostly sa a packaging of assorted wrappers and tricks that I wrote for
+mostly as a packaging of assorted wrappers and tricks that I wrote for
 my day to day work as a researcher in atmospheric sciences. Since then,
 it has grown organically and for my own needs and feedback from users.
 
@@ -74,7 +74,7 @@ citation("metR")
 #>     title = {metR: Tools for Easier Analysis of Meteorological Fields},
 #>     author = {Elio Campitelli},
 #>     year = {2021},
-#>     note = {R package version 0.19.0},
+#>     note = {R package version 0.19.1},
 #>     url = {https://eliocamp.github.io/metR/},
 #>     doi = {10.5281/zenodo.2593516},
 #>   }

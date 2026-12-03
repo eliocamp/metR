@@ -2,7 +2,7 @@
 
 metR packages several functions and utilities that make R better for
 handling meteorological data in the tidy data paradigm. It started
-mostly sa a packaging of assorted wrappers and tricks that I wrote for
+mostly as a packaging of assorted wrappers and tricks that I wrote for
 my day to day work as a researcher in atmospheric sciences. Since then,
 it has grown organically and for my own needs and feedback from users.
 
@@ -70,7 +70,7 @@ citation("metR")
 #>     title = {metR: Tools for Easier Analysis of Meteorological Fields},
 #>     author = {Elio Campitelli},
 #>     year = {2021},
-#>     note = {R package version 0.19.0},
+#>     note = {R package version 0.19.1},
 #>     url = {https://eliocamp.github.io/metR/},
 #>     doi = {10.5281/zenodo.2593516},
 #>   }

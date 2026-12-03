@@ -1,4 +1,9 @@
-# metR (development version)
+# metR 0.19.1
+
+## Backend changes
+
+-  Removed purrr dependnecy (@222, thanks @hadley).
+-  Moved sf to Suggests. 
 
 # metR 0.19.0
 
